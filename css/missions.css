@@ -1,0 +1,9 @@
+/* page: missions */
+/* missions */
+.mis{display:flex;flex-direction:column;gap:10px}
+.mi{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:center}
+.mi .gem{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;font-size:2rem;border:3px solid var(--r-legend);background:var(--bg-2)}
+.mi .gem.lock{filter:grayscale(1) brightness(.6)}
+.mi h3{font-size:1.05rem}
+.mi .bar{margin:6px 0 4px}
+

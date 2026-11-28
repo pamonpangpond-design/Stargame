@@ -1,0 +1,22 @@
+/* page: scoreboard (rows are shared with duel) */
+/* duel & board */
+.tbar{height:12px;border-radius:12px;background:var(--bg-2);overflow:hidden}
+.tbar i{display:block;height:100%;width:100%;background:var(--aqua);transition:background .3s}
+.vs{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;text-align:center}
+.vs .pl{padding:10px 6px;border-radius:16px;background:var(--bg-2);border:2px solid transparent;min-width:0}
+.vs .pl.on{border-color:var(--gold);background:var(--panel-2)}
+.vs .pl b{display:block;font-family:var(--f-display);font-size:1.7rem}
+.vs .pl span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.85rem}
+.rows{display:flex;flex-direction:column;gap:8px}
+.row{display:grid;grid-template-columns:38px 40px 1fr auto;gap:10px;align-items:center;background:var(--panel);border:2px solid var(--line);border-radius:16px;padding:8px 12px}
+.row.me{border-color:var(--gold);background:var(--panel-2)}
+.row .rk{font-family:var(--f-display);font-size:1.15rem;text-align:center}
+.row .a{font-size:1.5rem;text-align:center}
+.row .n{min-width:0}
+.row .n b{display:block;font-family:var(--f-display);font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row .x{font-family:var(--f-display);text-align:right;color:var(--gold)}
+.ranks summary{cursor:pointer;font-weight:700;list-style:none}
+.ranks summary::-webkit-details-marker{display:none}
+.rkl{display:grid;gap:6px;margin-top:10px;max-height:46vh;overflow:auto}
+.rkl div{display:grid;grid-template-columns:78px 1fr auto;gap:8px;align-items:center;padding:6px 10px;border-radius:12px;background:var(--bg-2)}
+.rkl span{font-weight:600}.rkl small{color:var(--dim)}

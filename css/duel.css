@@ -1,0 +1,17 @@
+/* page: friend duel */
+.row.duel{grid-template-columns:1fr auto auto}
+
+.rankp{display:flex;flex-direction:column;gap:10px}
+.rk-top{display:flex;align-items:center;gap:12px}
+.rk-top h3{font-size:1.4rem;line-height:1.2}
+.rk-ic{width:64px;height:64px;border-radius:20px;display:grid;place-items:center;font-size:2.2rem;background:#e4d4ff;border:3px solid #000;box-shadow:0 4px 0 #000}
+.rk-ladder summary{cursor:pointer;font-weight:700;list-style:none;color:var(--gold)}
+.rk-ladder summary::-webkit-details-marker{display:none}
+.rk-ladder ol{list-style:none;margin:10px 0 6px;padding:0;display:grid;gap:6px}
+.rk-ladder li{display:grid;grid-template-columns:34px 1fr auto;gap:8px;align-items:center;padding:6px 10px;border-radius:12px;background:var(--bg-2);opacity:.75}
+.rk-ladder li.done{opacity:1;background:var(--good-bg)}
+.rk-ladder li.now{opacity:1;background:var(--sun);border:2px solid #000}
+.rk-ladder li small{color:var(--dim)}
+.promo{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;font-size:2.4rem;padding:12px;border-radius:18px;background:var(--cream);border:3px solid #000;animation:pop .6s cubic-bezier(.2,1.6,.4,1)}
+.promo p{flex-basis:100%;font-size:1rem;font-weight:700;text-align:center;margin:0}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'none'; form-action 'self'"><meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>การ์ด · นักสำรวจจักรวาล</title>
+<meta name="claude:viewport-fit-sides" content="cover"><meta name="theme-color" content="#5a24d6"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="format-detection" content="telephone=no">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600&family=Noto+Sans+Thai+Looped:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/cards.css">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div id="app">
+  <div id="game" hidden>
+    <div class="hud" id="hud"></div>
+    <main id="view"></main>
+  </div>
+</div>
+<nav id="nav" hidden aria-label="เมนูหลัก"><div class="in">
+  <a href="learn.html" data-v="learn"><span>🔭</span>เรียน</a>
+  <a href="missions.html" data-v="missions"><span>🎯</span>ภารกิจ</a>
+  <a href="cards.html" data-v="cards"><span>🃏</span>การ์ด</a>
+  <a href="duel.html" data-v="duel"><span>⚔️</span>ดวล</a>
+  <a href="board.html" data-v="board"><span>🏆</span>อันดับ</a>
+</div></nav>
+<div id="modal" hidden role="dialog" aria-modal="true"></div>
+<div id="toasts" aria-live="polite"></div>
+<script src="js/data/lessons.js"></script>
+<script src="js/data/questions-more.js"></script>
+<script src="js/data/questions-extra.js"></script>
+<script src="js/data/cards.js"></script>
+<script src="js/data/config.js"></script>
+<script src="js/data/missions.js"></script>
+<script src="js/data/api-config.js"></script>
+<script src="js/core.js"></script>
+<script src="js/api.js"></script>
+<script src="js/online.js"></script>
+<script src="js/sky.js"></script>
+<script src="js/shell.js"></script>
+<script src="js/pages/hud.js"></script>
+<script src="js/cardmodal.js"></script>
+<script src="js/pages/cards.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
